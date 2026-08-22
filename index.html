@@ -189,6 +189,11 @@ nav.scrolled .logo-img{filter:brightness(0) saturate(100%) invert(27%) sepia(95%
 .cont-redes h5{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--tx3);margin-bottom:10px;font-weight:600}
 .red-btn{display:inline-flex;align-items:center;gap:7px;padding:8px 16px;border:1px solid rgba(255,255,255,.12);border-radius:5px;color:var(--tx2);font-size:.82rem;font-weight:500;margin-right:8px;transition:.2s}
 .red-btn:hover{border-color:var(--or);color:var(--or)}
+.cont-map{margin-top:26px;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.14);line-height:0}
+.cont-map iframe{width:100%;height:230px;border:0;display:block;filter:saturate(.9) contrast(1.05)}
+.cont-map-link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;color:var(--or2);font-size:.82rem;font-weight:600;transition:.2s}
+.cont-map-link svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;flex:none}
+.cont-map-link:hover{color:var(--or3)}
 .form-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:30px;backdrop-filter:blur(8px)}
 .form-card h3{font-family:'Inter',sans-serif;font-size:1rem;font-weight:700;color:#fff;margin-bottom:20px}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
@@ -303,14 +308,14 @@ body.loaded .hero-card{animation:up .9s .28s ease both;opacity:0}
     <div class="hero-grid">
       <div>
         <div class="hero-tag eyebrow">GMK Estudio Contable · La Banda, Santiago del Estero</div>
-        <h1>Tu empresa en<br>manos de <em>expertos</em><br>contables.</h1>
-        <p class="hero-sub">Cuatro contadores públicos matriculados trabajando en equipo para que vos te enfoques en crecer. Asesoramiento integral, personalizado y de confianza.</p>
+        <h1>Tu empresa en<br>manos de <em>expertos</em>.</h1>
+        <p class="hero-sub">Una alianza estratégica entre tres contadores y un especialista contable con 40 años de experiencia, trabajando en equipo para que vos te enfoques en crecer. Asesoramiento integral, personalizado y de confianza.</p>
         <div class="hero-btns">
           <a class="btn btn-or" href="#servicios">Conocer nuestros servicios</a>
           <a class="btn btn-ghost" href="#socios">Nuestro equipo →</a>
         </div>
         <div class="hero-strip">
-          <div class="hs"><span class="hs-n">4</span><div class="hs-l">Contadores matriculados</div></div>
+          <div class="hs"><span class="hs-n">4</span><div class="hs-l">Profesionales del equipo</div></div>
           <div class="hs"><span class="hs-n">6</span><div class="hs-l">Áreas de servicio</div></div>
           <div class="hs"><span class="hs-n">100%</span><div class="hs-l">Atención personalizada</div></div>
         </div>
@@ -335,7 +340,7 @@ body.loaded .hero-card{animation:up .9s .28s ease both;opacity:0}
         <div class="socio-foto"><div class="socio-placeholder"><svg viewBox="0 0 64 64"><circle cx="32" cy="22" r="13" stroke-width="1.5"/><path d="M6 58a26 26 0 0152 0" stroke-width="1.5"/></svg><p>Foto próximamente</p></div></div>
         <div class="socio-info">
           <div class="socio-titulo">Contador Público</div>
-          <div class="socio-nombre">Álvaro Gallegos</div>
+          <div class="socio-nombre">Álvaro Gallegos Brunet</div>
           <div class="socio-mp">Socio fundador</div>
           <button class="socio-wa" onclick="window.open('https://wa.me/5493854890391','_blank')">
             <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.3c1.9 1 4 1.6 6.2 1.6h.5c6.6 0 12-5.3 12-11.9S22.6 3 16 3z"/></svg>
@@ -346,9 +351,9 @@ body.loaded .hero-card{animation:up .9s .28s ease both;opacity:0}
       <div class="socio reveal">
         <div class="socio-foto"><div class="socio-placeholder"><svg viewBox="0 0 64 64"><circle cx="32" cy="22" r="13" stroke-width="1.5"/><path d="M6 58a26 26 0 0152 0" stroke-width="1.5"/></svg><p>Foto próximamente</p></div></div>
         <div class="socio-info">
-          <div class="socio-titulo">Contador Público</div>
+          <div class="socio-titulo">Especialista Contable</div>
           <div class="socio-nombre">Antonio Gallegos</div>
-          <div class="socio-mp">Socio fundador</div>
+          <div class="socio-mp">Socio fundador · 40 años de experiencia</div>
           <button class="socio-wa" onclick="window.open('https://wa.me/5493854875130','_blank')">
             <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.3c1.9 1 4 1.6 6.2 1.6h.5c6.6 0 12-5.3 12-11.9S22.6 3 16 3z"/></svg>
             Consultar
@@ -400,7 +405,7 @@ body.loaded .hero-card{animation:up .9s .28s ease both;opacity:0}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow light">Nuestros servicios</div>
-      <h2>Soluciones contables para cada etapa de tu negocio</h2>
+      <h2>Soluciones para cada etapa de tu negocio</h2>
     </div>
     <div class="serv-grid">
       <div class="scard reveal">
@@ -454,12 +459,12 @@ body.loaded .hero-card{animation:up .9s .28s ease both;opacity:0}
       <div class="pqcard reveal">
         <div class="pq-ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
         <h3>4 especialistas en un solo estudio</h3>
-        <p>Cuatro contadores públicos con diferentes especializaciones trabajando de manera coordinada. Tu consulta siempre tiene al experto indicado.</p>
+        <p>Una alianza estratégica entre tres contadores y un especialista contable con 40 años de experiencia trabajando de manera coordinada. Tu consulta siempre tiene al experto indicado.</p>
       </div>
       <div class="pqcard reveal">
         <div class="pq-ico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
-        <h3>Contadores matriculados</h3>
-        <p>Todos nuestros socios cuentan con matrícula profesional habilitante. Cada asesoramiento está respaldado técnica y legalmente.</p>
+        <h3>Equipo matriculado y experimentado</h3>
+        <p>Nuestros contadores cuentan con matrícula profesional habilitante, respaldados por 40 años de experiencia combinada en el equipo.</p>
       </div>
       <div class="pqcard reveal">
         <div class="pq-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
@@ -493,7 +498,7 @@ body.loaded .hero-card{animation:up .9s .28s ease both;opacity:0}
     <div class="cont-grid">
       <div class="cont-left reveal">
         <div class="eyebrow">Contacto</div>
-        <h2>Hablemos de tu situación contable</h2>
+        <h2>Hablemos de tu situación</h2>
         <p>Contanos en qué área necesitás asesoramiento y te asignamos el socio más indicado para tu caso. Sin compromiso.</p>
         <div class="cont-dato"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.12 1.2 2 2 0 012.11 0h3a2 2 0 012 1.72.19 19.4 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.45-.45a2 2 0 012.11-.45 19.4 19.4 0 002.81.7A2 2 0 0122 14.92z"/></svg>+54 9 3854 89-0391 · +54 9 3855 79-1061</div>
         <div class="cont-dato"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>La Banda, Santiago del Estero, Argentina</div>
@@ -504,6 +509,13 @@ body.loaded .hero-card{animation:up .9s .28s ease both;opacity:0}
             @krupickemanuel
           </a>
         </div>
+        <div class="cont-map">
+          <iframe src="https://www.google.com/maps?q=Soler+147,+G4300+La+Banda,+Santiago+del+Estero&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Ubicación de GMK Estudio Contable en el mapa"></iframe>
+        </div>
+        <a class="cont-map-link" href="https://maps.app.goo.gl/6RkiQ18si9x1zWEs7" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Ver ubicación en Google Maps
+        </a>
       </div>
       <div class="reveal">
         <div class="form-card">
@@ -540,10 +552,10 @@ body.loaded .hero-card{animation:up .9s .28s ease both;opacity:0}
     <div class="ft-grid">
       <div class="ft-brand">
         <img class="ft-logo" src="data:image/png;base64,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" alt="GMK Estudio Contable">
-        <p>Cuatro contadores públicos matriculados al servicio de tu negocio. La Banda, Santiago del Estero.</p>
+        <p>Tres contadores públicos y un especialista contable al servicio de tu negocio. La Banda, Santiago del Estero.</p>
       </div>
       <div class="ft-col"><h5>Servicios</h5><span>Monotributistas</span><span>Inscriptos · IVA · IIBB</span><span>Sociedades</span><span>Liquidación sueldos</span><span>Ganancias · IPVU</span></div>
-      <div class="ft-col"><h5>El equipo</h5><span>Álvaro Gallegos</span><span>Antonio Gallegos</span><span>Cristian Moukarzel</span><span>Emanuel Krupick</span></div>
+      <div class="ft-col"><h5>El equipo</h5><span>Álvaro Gallegos Brunet</span><span>Antonio Gallegos</span><span>Cristian Moukarzel</span><span>Emanuel Krupick</span></div>
       <div class="ft-col"><h5>Contacto</h5><a href="https://wa.me/5493855791061">+54 9 3855 79-1061</a><a href="https://wa.me/5493854890391">+54 9 3854 89-0391</a><span>La Banda, Sgo. del Estero</span><a href="https://instagram.com/krupickemanuel" target="_blank">@krupickemanuel</a></div>
     </div>
     <div class="ft-bottom">
@@ -558,12 +570,12 @@ body.loaded .hero-card{animation:up .9s .28s ease both;opacity:0}
   <div class="wa-popup" id="waPopup">
     <a class="wa-contact" href="https://wa.me/5493854890391" target="_blank" rel="noopener">
       <div class="wa-contact-av">AG</div>
-      <div><span class="wa-contact-name">Álvaro Gallegos</span><span class="wa-contact-role">Contador Público</span></div>
+      <div><span class="wa-contact-name">Álvaro Gallegos Brunet</span><span class="wa-contact-role">Contador Público</span></div>
       <div class="wa-contact-wa"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.3c1.9 1 4 1.6 6.2 1.6h.5c6.6 0 12-5.3 12-11.9S22.6 3 16 3z"/></svg></div>
     </a>
     <a class="wa-contact" href="https://wa.me/5493854875130" target="_blank" rel="noopener">
       <div class="wa-contact-av">AG</div>
-      <div><span class="wa-contact-name">Antonio Gallegos</span><span class="wa-contact-role">Contador Público</span></div>
+      <div><span class="wa-contact-name">Antonio Gallegos</span><span class="wa-contact-role">Especialista Contable</span></div>
       <div class="wa-contact-wa"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.3c1.9 1 4 1.6 6.2 1.6h.5c6.6 0 12-5.3 12-11.9S22.6 3 16 3z"/></svg></div>
     </a>
     <a class="wa-contact" href="https://wa.me/5493854780661" target="_blank" rel="noopener">
